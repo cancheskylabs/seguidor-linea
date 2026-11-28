@@ -5,6 +5,9 @@
 const int SENSOR_IZQ = 3;
 const int SENSOR_DER = 4;
 
+
+
+
 // Motor izquierdo (IN1, IN2) y derecho (IN3, IN4)
 const int IN1 = 5;
 const int IN2 = 6;
