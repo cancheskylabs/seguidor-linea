@@ -2,8 +2,8 @@
 // Sensor = 1 cuando está sobre la línea negra
 
 // Sensores
-const int SENSOR_IZQ = 2;
-const int SENSOR_DER = 3;
+const int SENSOR_IZQ = 3;
+const int SENSOR_DER = 4;
 
 // Motor izquierdo (IN1, IN2) y derecho (IN3, IN4)
 const int IN1 = 5;
